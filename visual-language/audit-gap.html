@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es-419">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>¿Dónde aparece la brecha? · Janus Design</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #071a33;
+      --muted: #46566b;
+      --paper: #f7f9fc;
+      --line: #b6c4d5;
+      --design: #3fe0f0;
+      --operation: #2fc4a8;
+      --evidence: #9b7bff;
+      --limit: #ffb547;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: var(--ink); background: var(--paper); font: 1rem/1.5 system-ui, sans-serif; }
+    main { max-width: 62rem; padding: clamp(1.25rem, 5vw, 3.25rem); margin: auto; }
+    h1, h2, p { margin: 0; }
+    h1 { font-size: clamp(2rem, 5vw, 3.25rem); line-height: 1.08; letter-spacing: -.035em; }
+    h2 { font-size: 1.125rem; line-height: 1.24; }
+    p { color: var(--muted); }
+    header p { margin: .8rem 0 1.7rem; }
+    .inputs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+    .node {
+      display: grid; grid-template-columns: 3.25rem 1fr; align-items: center; gap: .85rem;
+      background: #fff; padding: 1rem; border: 1px solid var(--line);
+      border-inline-start: .375rem solid var(--function); border-radius: .625rem;
+    }
+    .node img { display: block; width: 3.25rem; height: 3.25rem; }
+    .node p { margin-top: .25rem; }
+    .criterion { --function: var(--design); }
+    .records { --function: var(--evidence); }
+    .comparison { --function: var(--operation); }
+    .gap { --function: var(--limit); background: #fff7e9; }
+    .relation {
+      margin: .55rem 0; text-align: center; font-size: .875rem;
+      font-weight: 650; line-height: 1.35;
+    }
+    .relation span { display: block; color: var(--ink); font-size: 1.4rem; }
+    footer { margin-top: 1.1rem; padding-top: .75rem; border-top: 1px solid var(--line); font-size: .875rem; }
+    @media (max-width: 38rem) {
+      .inputs { grid-template-columns: 1fr; gap: .625rem; }
+      .node { padding: .8rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>¿Dónde aparece la brecha?</h1>
+      <p>Un registro era exigible. La consulta se limita a las fuentes y al corte declarados.</p>
+    </header>
+    <div class="inputs">
+      <section class="node criterion" data-pictogram="JPV-REG-CRI-001">
+        <img src="pictograms/criterio.svg" alt="" width="52" height="52">
+        <div><h2>Criterio</h2><p>Qué debía quedar registrado al corte.</p></div>
+      </section>
+      <section class="node records" data-pictogram="JPV-DOC-REG-001">
+        <img src="pictograms/registro.svg" alt="" width="52" height="52">
+        <div><h2>Registro</h2><p>Qué se encontró en las fuentes consultadas.</p></div>
+      </section>
+    </div>
+    <p class="relation">Ambos insumos se contrastan <span aria-hidden="true">↓</span></p>
+    <section class="node comparison" data-pictogram="JPV-ACT-COM-001">
+      <img src="pictograms/comparacion.svg" alt="" width="52" height="52">
+      <div><h2>Comparación</h2><p>¿Aparece el registro esperado dentro del alcance?</p></div>
+    </section>
+    <p class="relation">En este ejemplo, la comparación muestra una brecha <span aria-hidden="true">↓</span></p>
+    <section class="node gap" data-pictogram="JPV-EST-FAL-001">
+      <img src="pictograms/faltante.svg" alt="" width="52" height="52">
+      <div><h2>Faltante</h2><p>El registro esperado está ausente en el alcance consultado.</p></div>
+    </section>
+    <footer><p>Ejemplo conceptual. Pictogramas de IMB · Janus PictoPaleta Visual v1.0.</p></footer>
+  </main>
+</body>
+</html>

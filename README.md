@@ -23,6 +23,10 @@ Excluded:
 - `janus-tokens.css` → canonical shared tokens
 - `janus-base.css` → minimal reusable baseline
 
+## Visual language
+
+- [Pictograms and diagram conventions](visual-language/README.md)
+
 ## Adoption model
 
 Recommended order:

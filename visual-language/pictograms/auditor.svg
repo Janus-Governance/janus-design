@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Auditor">
+  <path d="M48 35A27 27 0 1 1 48 89A27 27 0 0 1 48 35ZM13 141C17 111 31 97 48 97C65 97 79 111 83 141H13ZM119 29H206L231 54V158H119V29Z" fill="var(--jpv-fill,currentColor)" opacity="0.18"/>
+  <path d="M48 29A33 33 0 1 1 48 95A33 33 0 0 1 48 29ZM8 145C11 111 27 97 48 97C69 97 85 111 88 145H8ZM119 23H205L237 55V156M119 23V174H150M205 24V56H236M139 73H209M139 101H198M139 129H181" fill="none" stroke="currentColor" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M170 139A35 35 0 1 0 170 209A35 35 0 0 0 170 139ZM195 199L235 239" fill="none" stroke="currentColor" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

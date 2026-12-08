@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Evidencia">
+  <path d="M28 63H86C86 37 104 19 128 19C152 19 170 37 170 63H218V129C195 129 178 146 178 169C178 192 195 209 218 209V229H28V181C52 181 70 163 70 139C70 115 52 97 28 97V63Z" fill="var(--jpv-fill,currentColor)" opacity="0.18"/>
+  <path d="M28 56H80C80 25 101 5 128 5C155 5 176 25 176 56H218A13 13 0 0 1 231 69V130M28 56A13 13 0 0 0 15 69V105C41 99 64 119 64 145C64 171 41 191 15 185V216A13 13 0 0 0 28 229H153" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="178" cy="174" r="34" fill="var(--jpv-fill,currentColor)"/>
+  <path d="M178 132A42 42 0 1 0 178 216A42 42 0 0 0 178 132ZM208 204L242 238" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
