@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="es-419">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pictogramas · Janus Design</title>
+  <style>
+    :root { color-scheme: light; --ink: #071A33; --muted: #48586b; --paper: #f7f9fc; --line: #cbd4df; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.45 system-ui, sans-serif; }
+    main { max-width: 76rem; margin: auto; padding: clamp(1.25rem, 4vw, 3rem); }
+    header, section { margin-bottom: 2rem; }
+    h1, h2, h3, p { margin: 0; }
+    h1 { font-size: clamp(2rem, 5vw, 3.25rem); line-height: 1.12; letter-spacing: -.04em; }
+    h2 { margin-bottom: .75rem; font-size: 1.3rem; }
+    h3 { font-size: 1.05rem; }
+    p { color: var(--muted); }
+    header p, nav { margin-top: .6rem; }
+    a { color: #12578c; text-underline-offset: .18em; }
+    .palette, .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15.5rem), 1fr)); gap: .7rem; }
+    .color, article { background: white; border-radius: .55rem; border: 1px solid var(--line); padding: .9rem; }
+    .color { display: flex; align-items: center; gap: .55rem; }
+    .swatch { width: 1.1rem; height: 1.1rem; flex: none; border: 1px solid #a1aebf; border-radius: 50%; }
+    .entry { display: grid; grid-template-columns: 3.25rem 1fr; gap: .7rem; align-items: start; }
+    img { width: 3.25rem; height: 3.25rem; object-fit: contain; }
+    code { color: var(--muted); font: .75rem ui-monospace, monospace; overflow-wrap: anywhere; }
+    .meaning { margin-top: .55rem; }
+    .pending { margin-top: .35rem; color: #854b08; font-size: .85rem; font-weight: 650; }
+    details { margin-top: .65rem; font-size: .875rem; color: var(--muted); }
+    summary { color: #12578c; cursor: pointer; }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Catálogo de pictogramas</h1>
+    <p>Janus PictoPaleta Visual v1.0 de IMB · 34 símbolos organizados en siete familias.</p>
+    <p>El catálogo señala los cuatro ajustes ópticos pendientes en IMB.</p>
+    <nav aria-label="Material relacionado"><a href="governance-gap.html">Ver la brecha de gobernanza</a> · <a href="audit-gap.html">Ver el caso del registro faltante</a> · <a href="catalog.json">Abrir el catálogo con huellas</a> · <a href="LICENSE">Licencia MIT</a></nav>
+  </header>
+  <section>
+    <h2>Paleta funcional</h2>
+    <div class="palette">
+      <div class="color"><span class="swatch" style="background:#E8EEF7" aria-hidden="true"></span><div>Encuadre / neutro<br><code>#E8EEF7</code></div></div>
+      <div class="color"><span class="swatch" style="background:#3FE0F0" aria-hidden="true"></span><div>Diseño y medición<br><code>#3FE0F0</code></div></div>
+      <div class="color"><span class="swatch" style="background:#2FC4A8" aria-hidden="true"></span><div>Operación<br><code>#2FC4A8</code></div></div>
+      <div class="color"><span class="swatch" style="background:#9B7BFF" aria-hidden="true"></span><div>Información y evidencia<br><code>#9B7BFF</code></div></div>
+      <div class="color"><span class="swatch" style="background:#FF3D7F" aria-hidden="true"></span><div>Decisión de autoridad<br><code>#FF3D7F</code></div></div>
+      <div class="color"><span class="swatch" style="background:#FFB547" aria-hidden="true"></span><div>Límite, faltante o cambio<br><code>#FFB547</code></div></div>
+    </div>
+  </section>
+  <section>
+    <h2>Personas, roles y organizaciones</h2>
+    <div class="cards">
+      <article data-id="JPV-ROL-PER-001"><div class="entry"><img src="pictograms/persona.svg" width="52" height="52" alt=""><div><h3>Persona</h3><code>JPV-ROL-PER-001</code></div></div><p class="meaning">Individuo o participante genérico</p><details><summary>Límite de uso</summary><p>No expresa responsabilidad, autoridad ni auditoría por sí solo</p></details></article>
+      <article data-id="JPV-ORG-EQU-001"><div class="entry"><img src="pictograms/equipo.svg" width="52" height="52" alt=""><div><h3>Equipo</h3><code>JPV-ORG-EQU-001</code></div></div><p class="meaning">Grupo de personas que actúa como equipo</p><details><summary>Límite de uso</summary><p>No representa una organización externa ni asigna responsabilidades individuales</p></details></article>
+      <article data-id="JPV-ROL-OPE-001"><div class="entry"><img src="pictograms/operador.svg" width="52" height="52" alt=""><div><h3>Operador</h3><code>JPV-ROL-OPE-001</code></div></div><p class="meaning">Persona que presta atención o soporte con auricular</p><details><summary>Límite de uso</summary><p>No representa el auricular aislado ni un sistema</p></details></article>
+      <article data-id="JPV-ROL-RES-001"><div class="entry"><img src="pictograms/responsable.svg" width="52" height="52" alt=""><div><h3>Responsable</h3><code>JPV-ROL-RES-001</code></div></div><p class="meaning">Persona con responsabilidad asignada; estrella visible</p><details><summary>Límite de uso</summary><p>No implica autoridad formal ni aprobación</p></details></article>
+      <article data-id="JPV-ROL-AUT-001"><div class="entry"><img src="pictograms/autoridad.svg" width="52" height="52" alt=""><div><h3>Autoridad</h3><code>JPV-ROL-AUT-001</code></div></div><p class="meaning">Persona con llave que puede autorizar o decidir</p><details><summary>Límite de uso</summary><p>No usar como autorización aislada ni como responsable genérico</p></details></article>
+      <article data-id="JPV-ROL-AUD-001"><div class="entry"><img src="pictograms/auditor.svg" width="52" height="52" alt=""><div><h3>Auditor</h3><code>JPV-ROL-AUD-001</code><p class="pending">Revisión óptica pendiente en IMB</p></div></div><p class="meaning">Persona que examina evidencia documental</p><details><summary>Límite de uso</summary><p>No sustituye la actividad Auditoría</p></details></article>
+      <article data-id="JPV-ORG-PRO-001"><div class="entry"><img src="pictograms/proveedor.svg" width="52" height="52" alt=""><div><h3>Proveedor</h3><code>JPV-ORG-PRO-001</code></div></div><p class="meaning">Organización o tercero proveedor de bienes o servicios</p><details><summary>Límite de uso</summary><p>No representa equipo interno ni sistema técnico</p></details></article>
+    </div>
+  </section>
+  <section>
+    <h2>Sistemas y herramientas</h2>
+    <div class="cards">
+      <article data-id="JPV-SIS-SIS-001"><div class="entry"><img src="pictograms/sistema.svg" width="52" height="52" alt=""><div><h3>Sistema</h3><code>JPV-SIS-SIS-001</code></div></div><p class="meaning">Sistema u objeto técnico genérico</p><details><summary>Límite de uso</summary><p>No identificar automáticamente como IA</p></details></article>
+      <article data-id="JPV-SIS-IA-001"><div class="entry"><img src="pictograms/sistema-ia.svg" width="52" height="52" alt=""><div><h3>Sistema de IA</h3><code>JPV-SIS-IA-001</code></div></div><p class="meaning">Sistema que incorpora inteligencia artificial</p><details><summary>Límite de uso</summary><p>No usar para sistemas convencionales ni atribuir capacidades no verificadas</p></details></article>
+      <article data-id="JPV-HER-AUR-001"><div class="entry"><img src="pictograms/auricular.svg" width="52" height="52" alt=""><div><h3>Auricular</h3><code>JPV-HER-AUR-001</code></div></div><p class="meaning">Auricular con micrófono como herramienta</p><details><summary>Límite de uso</summary><p>No representa al operador o rol humano</p></details></article>
+      <article data-id="JPV-HER-GEN-001"><div class="entry"><img src="pictograms/herramienta.svg" width="52" height="52" alt=""><div><h3>Herramienta</h3><code>JPV-HER-GEN-001</code></div></div><p class="meaning">Herramienta o medio técnico genérico</p><details><summary>Límite de uso</summary><p>No usar cuando exista una entrada específica más precisa</p></details></article>
+      <article data-id="JPV-SIS-REP-001"><div class="entry"><img src="pictograms/repositorio.svg" width="52" height="52" alt=""><div><h3>Repositorio</h3><code>JPV-SIS-REP-001</code></div></div><p class="meaning">Repositorio o almacenamiento organizado</p><details><summary>Límite de uso</summary><p>No implica servidor, archivo individual ni control de versiones</p></details></article>
+      <article data-id="JPV-SIS-SER-001"><div class="entry"><img src="pictograms/servidor.svg" width="52" height="52" alt=""><div><h3>Servidor</h3><code>JPV-SIS-SER-001</code></div></div><p class="meaning">Servidor según la lámina aprobada: cilindro y estación</p><details><summary>Límite de uso</summary><p>No agregar los tres cilindros descartados ni confundir con repositorio</p></details></article>
+      <article data-id="JPV-HER-PC-001"><div class="entry"><img src="pictograms/pc.svg" width="52" height="52" alt=""><div><h3>PC</h3><code>JPV-HER-PC-001</code></div></div><p class="meaning">Computadora personal o estación de trabajo</p><details><summary>Límite de uso</summary><p>No representa servidor ni sistema abstracto</p></details></article>
+    </div>
+  </section>
+  <section>
+    <h2>Documentos y registros</h2>
+    <div class="cards">
+      <article data-id="JPV-DOC-DOC-001"><div class="entry"><img src="pictograms/documento.svg" width="52" height="52" alt=""><div><h3>Documento</h3><code>JPV-DOC-DOC-001</code></div></div><p class="meaning">Documento u hoja clásica</p><details><summary>Límite de uso</summary><p>No usar para planilla, contrato o carpeta cuando se requiera distinguirlos</p></details></article>
+      <article data-id="JPV-DOC-REG-001"><div class="entry"><img src="pictograms/registro.svg" width="52" height="52" alt=""><div><h3>Registro</h3><code>JPV-DOC-REG-001</code></div></div><p class="meaning">Registro estructurado en forma de planilla</p><details><summary>Límite de uso</summary><p>No equivale a cualquier documento ni implica evidencia suficiente</p></details></article>
+      <article data-id="JPV-DOC-CON-001"><div class="entry"><img src="pictograms/contrato.svg" width="52" height="52" alt=""><div><h3>Contrato</h3><code>JPV-DOC-CON-001</code></div></div><p class="meaning">Contrato o documento formal suscrito</p><details><summary>Límite de uso</summary><p>No implica aprobación, vigencia ni cumplimiento</p></details></article>
+      <article data-id="JPV-DOC-ARC-001"><div class="entry"><img src="pictograms/archivo.svg" width="52" height="52" alt=""><div><h3>Archivo</h3><code>JPV-DOC-ARC-001</code></div></div><p class="meaning">Archivo o carpeta de documentos</p><details><summary>Límite de uso</summary><p>No representa repositorio técnico ni registro individual</p></details></article>
+    </div>
+  </section>
+  <section>
+    <h2>Actividades y métodos</h2>
+    <div class="cards">
+      <article data-id="JPV-ACT-AUD-A-001"><div class="entry"><img src="pictograms/auditoria.svg" width="52" height="52" alt=""><div><h3>Auditoría</h3><code>JPV-ACT-AUD-A-001</code></div></div><p class="meaning">Actividad de auditoría: documento con lupa integrada</p><details><summary>Límite de uso</summary><p>No representa al auditor; la lupa sola queda reservada a Búsqueda</p></details></article>
+      <article data-id="JPV-ACT-BUS-001"><div class="entry"><img src="pictograms/busqueda.svg" width="52" height="52" alt=""><div><h3>Búsqueda</h3><code>JPV-ACT-BUS-001</code></div></div><p class="meaning">Búsqueda o localización mediante lupa aislada</p><details><summary>Límite de uso</summary><p>No usar para auditoría ni aprobación</p></details></article>
+      <article data-id="JPV-ACT-MED-001"><div class="entry"><img src="pictograms/medicion.svg" width="52" height="52" alt=""><div><h3>Medición</h3><code>JPV-ACT-MED-001</code></div></div><p class="meaning">Medición o indicador cuantitativo</p><details><summary>Límite de uso</summary><p>No implica eficacia, logro ni evaluación positiva</p></details></article>
+      <article data-id="JPV-ACT-COM-001"><div class="entry"><img src="pictograms/comparacion.svg" width="52" height="52" alt=""><div><h3>Comparación</h3><code>JPV-ACT-COM-001</code></div></div><p class="meaning">Comparación entre documentos, estados u objetos</p><details><summary>Límite de uso</summary><p>No implica decisión ni equivalencia</p></details></article>
+    </div>
+  </section>
+  <section>
+    <h2>Reglas y decisiones</h2>
+    <div class="cards">
+      <article data-id="JPV-REG-CRI-001"><div class="entry"><img src="pictograms/criterio.svg" width="52" height="52" alt=""><div><h3>Criterio</h3><code>JPV-REG-CRI-001</code></div></div><p class="meaning">Criterio, regla de referencia o pauta consultable</p><details><summary>Límite de uso</summary><p>No atribuir carácter normativo oficial por el pictograma</p></details></article>
+      <article data-id="JPV-DEC-DEC-001"><div class="entry"><img src="pictograms/decision.svg" width="52" height="52" alt=""><div><h3>Decisión</h3><code>JPV-DEC-DEC-001</code></div></div><p class="meaning">Elección o bifurcación entre alternativas</p><details><summary>Límite de uso</summary><p>No usar como aprobación o verificación automática</p></details></article>
+      <article data-id="JPV-DEC-AUT-001"><div class="entry"><img src="pictograms/autorizacion.svg" width="52" height="52" alt=""><div><h3>Autorización</h3><code>JPV-DEC-AUT-001</code></div></div><p class="meaning">Autorización o acceso concedido mediante llave</p><details><summary>Límite de uso</summary><p>No representa a la persona Autoridad</p></details></article>
+      <article data-id="JPV-REG-RES-001"><div class="entry"><img src="pictograms/restriccion.svg" width="52" height="52" alt=""><div><h3>Restricción</h3><code>JPV-REG-RES-001</code></div></div><p class="meaning">Restricción, bloqueo o acción no permitida</p><details><summary>Límite de uso</summary><p>No implica riesgo ni faltante por sí sola</p></details></article>
+      <article data-id="JPV-REG-NOR-001"><div class="entry"><img src="pictograms/norma.svg" width="52" height="52" alt=""><div><h3>Norma</h3><code>JPV-REG-NOR-001</code></div></div><p class="meaning">Convención JPV para una norma o cuerpo normativo</p><details><summary>Límite de uso</summary><p>No es símbolo oficial de ISO ni acredita conformidad</p></details></article>
+    </div>
+  </section>
+  <section>
+    <h2>Estados y límites</h2>
+    <div class="cards">
+      <article data-id="JPV-EST-ADV-001"><div class="entry"><img src="pictograms/advertencia.svg" width="52" height="52" alt=""><div><h3>Advertencia</h3><code>JPV-EST-ADV-001</code></div></div><p class="meaning">Advertencia o condición que requiere atención</p><details><summary>Límite de uso</summary><p>No equivale automáticamente a incumplimiento</p></details></article>
+      <article data-id="JPV-EST-PEN-001"><div class="entry"><img src="pictograms/pendiente.svg" width="52" height="52" alt=""><div><h3>Pendiente</h3><code>JPV-EST-PEN-001</code></div></div><p class="meaning">Estado pendiente o en espera</p><details><summary>Límite de uso</summary><p>No confirma fecha, atraso ni incumplimiento</p></details></article>
+      <article data-id="JPV-EST-FAL-001"><div class="entry"><img src="pictograms/faltante.svg" width="52" height="52" alt=""><div><h3>Faltante</h3><code>JPV-EST-FAL-001</code></div></div><p class="meaning">Información, evidencia o elemento faltante</p><details><summary>Límite de uso</summary><p>No prueba inexistencia ni no conformidad</p></details></article>
+      <article data-id="JPV-EST-CAM-001"><div class="entry"><img src="pictograms/cambio.svg" width="52" height="52" alt=""><div><h3>Cambio</h3><code>JPV-EST-CAM-001</code></div></div><p class="meaning">Cambio, actualización o reapertura</p><details><summary>Límite de uso</summary><p>No implica mejora ni aprobación</p></details></article>
+    </div>
+  </section>
+  <section>
+    <h2>Evaluación y resultados</h2>
+    <div class="cards">
+      <article data-id="JPV-DOC-EVI-001"><div class="entry"><img src="pictograms/evidencia.svg" width="52" height="52" alt=""><div><h3>Evidencia</h3><code>JPV-DOC-EVI-001</code><p class="pending">Revisión óptica pendiente en IMB</p></div></div><p class="meaning">Información examinada frente a un criterio</p><details><summary>Límite de uso</summary><p>Aporta información a la evaluación; no es necesariamente un documento ni prueba por sí sola cumplimiento o incumplimiento</p></details></article>
+      <article data-id="JPV-DOC-HAL-001"><div class="entry"><img src="pictograms/hallazgo.svg" width="52" height="52" alt=""><div><h3>Hallazgo</h3><code>JPV-DOC-HAL-001</code><p class="pending">Revisión óptica pendiente en IMB</p></div></div><p class="meaning">Resultado de evaluar evidencia contra criterios</p><details><summary>Límite de uso</summary><p>Es un resultado de evaluación; no implica automáticamente no conformidad, sanción ni decisión</p></details></article>
+      <article data-id="JPV-DOC-CLU-001"><div class="entry"><img src="pictograms/conclusion.svg" width="52" height="52" alt=""><div><h3>Conclusión</h3><code>JPV-DOC-CLU-001</code><p class="pending">Revisión óptica pendiente en IMB</p></div></div><p class="meaning">Síntesis del conjunto de hallazgos</p><details><summary>Límite de uso</summary><p>Es un resultado de evaluación; no representa autorización, aprobación ni decisión de autoridad</p></details></article>
+    </div>
+  </section>
+</main>
+</body>
+</html>
