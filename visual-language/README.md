@@ -1,6 +1,6 @@
 # Janus visual language
 
-This directory contains the complete 34-symbol IMB Janus PictoPaleta Visual v1.0 catalog. The examples show the governance gap and a narrower missing-record case.
+Martín Nicolás Sánchez Morales designed Janus PictoPaleta Visual to communicate ideas and used it at IMB Institute. This directory contains the complete 34-symbol JPV v1.0 catalog. The examples show the governance gap and a narrower missing-record case.
 
 [Browse the visual catalog](catalog.html) · [Governance gap](governance-gap.html) · [Missing-record example](audit-gap.html) · [Read the versioned catalog](catalog.json)
 
@@ -27,7 +27,7 @@ The example assumes a recorded, applicable and due expectation and consultation 
 
 ## Provenance
 
-All 34 SVGs come from **IMB Janus PictoPaleta Visual v1.0**. The catalog records the classes, meanings, limitations, source-relative paths and SHA-256 digests. File hashes identify the source snapshot. The IMB review record reports technical validation of all 34 SVGs at 41 px on light and dark backgrounds. It records approval of 30 SVGs and pending optical review of Auditor, Evidencia, Hallazgo and Conclusión.
+The technical source snapshot for the 34 SVGs is preserved in the IMB working repository. The source notes document image generation under Martín's visual direction, local vectorization, and optical adjustments. The catalog records the classes, meanings, limitations, source-relative paths and SHA-256 digests. File hashes identify the source snapshot. The IMB review record reports technical validation of all 34 SVGs at 41 px on light and dark backgrounds. It records approval of 30 SVGs and pending optical review of Auditor, Evidencia, Hallazgo and Conclusión.
 
 ## License
 
