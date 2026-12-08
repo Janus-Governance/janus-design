@@ -1,8 +1,14 @@
 {
   "version": "0.2.0",
   "license": "MIT",
+  "design_credit": {
+    "designer": "Martín Nicolás Sánchez Morales",
+    "purpose_es_419": "Comunicar ideas mediante un lenguaje visual",
+    "used_at": ["IMB Institute"]
+  },
   "source": {
-    "project": "IMB",
+    "project": "Janus PictoPaleta Visual",
+    "repository": "IMB",
     "name": "Janus PictoPaleta Visual",
     "version": "1.0",
     "catalog": "tools/authoring/imb/visual_system/jpv_v1/catalog.json",
